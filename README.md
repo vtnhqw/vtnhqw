@@ -52,17 +52,17 @@ A minimal Islamic companion: prayer times, the Quran, and Islamic dates in one c
 </td>
 <td width="50%" valign="top">
 
-#### 02 / TRADINGVIEW INDICATOR
+#### 02 / TERMINAL
 
-**Market insights, made visual.**
+**Read the market at a glance.**
 
-An interactive technical analysis project for exploring trading indicators and market visualization.
+An interactive terminal for technical analysis. Explore indicators, study price action and turn raw market data into clear, visual insight.
 
-`Trading Indicators` · `Technical Analysis` · `Market Visualization`
+`Technical Analysis` · `Trading Indicators` · `Data Visualization`
 
 <br/>
 
-[![Live Website](https://img.shields.io/badge/VIEW_LIVE_PROJECT-202020?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vtnhqw.github.io/TradingView-Indicator/)
+[![Live Website](https://img.shields.io/badge/VIEW_LIVE_PROJECT-202020?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vtnhqw.github.io/Terminal-VT/)
 
 </td>
 </tr>
